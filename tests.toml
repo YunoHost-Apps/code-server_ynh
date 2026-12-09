@@ -16,4 +16,4 @@ test_format = 1.0
     # Commits to test upgrade from
     # -------------------------------
 
-    test_upgrade_from.ce90098.name = "Upgrade from 4.13.0"
+    test_upgrade_from.d16aaafb0faf661541e3739a92e12084437875ca.name = "4.146.0"
